@@ -159,7 +159,7 @@ func main() {
     }
     print(f"billing: {summary}; missing customer: {missing}")
 
-    print(f"version: {Stripe.version() == '1.0.3' and Stripe.userAgent().startsWith('lam-stripe/1.0.3 ')}")
+    print(f"version: {Stripe.version() == '1.1.0' and Stripe.userAgent().startsWith('lam-stripe/1.1.0 ')}")
     mock.stop()
     print("ok")
 }

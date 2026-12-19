@@ -43,18 +43,18 @@ that compiles to Go.
 
 ## Install
 
-Requires `lamc` 3.0 or newer. Add the dependency to your project's
+Requires `lamc` 5.0 or newer (`>=5.0, <6`). Add the dependency to your project's
 `lamlib.toml`:
 
 ```toml
 [dependencies]
-"@lam/stripe" = { git = "https://github.com/thallium-solutions/lam-stripe.git", ref = "1.0.3" }
+"@lam/stripe" = { git = "https://github.com/thallium-solutions/lam-stripe.git", ref = "1.1.0" }
 ```
 
 and run `lamc install`, or install it directly:
 
 ```sh
-lamc install https://github.com/thallium-solutions/lam-stripe.git@1.0.3
+lamc install https://github.com/thallium-solutions/lam-stripe.git@1.1.0
 ```
 
 Import from the scoped package:
